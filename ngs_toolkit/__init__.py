@@ -252,3 +252,7 @@ from ngs_toolkit.atacseq import ATACSeqAnalysis
 from ngs_toolkit.chipseq import ChIPSeqAnalysis
 from ngs_toolkit.cnv import CNVAnalysis
 from ngs_toolkit.rnaseq import RNASeqAnalysis
+
+from ngs_toolkit.exceptions import (
+    Error, InputError, UserInputError, NetworkError, DependencyError, DependencyNotFoundError
+)
